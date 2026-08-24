@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="shortcut icon" href="/assets/images/logo-white.png" type="image/x-icon">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/index.css">
+</head>
+
+<body class="loading">
+
+  <div id="loader">
+    <div class="loader-wrap" id="loaderWrap">
+      <div class="loader-dots" id="loaderDots"><span></span><span></span><span></span></div>
+      <div class="loader-logo" id="loaderLogo">
+        <img src="/assets/images/logo-black.png" alt="Logo">
+      </div>
+    </div>
+  </div>
+
+  <canvas id="bg-canvas"></canvas>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <nav>
+    <div class="logo-mark">
+      <!-- swap src to your own photo -->
+      <img src="/assets/images/logo-black.png" alt="Raffy Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg id="themeIcon" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <line x1="12" y1="2" x2="12" y2="4" />
+          <line x1="12" y1="20" x2="12" y2="22" />
+          <line x1="4.2" y1="4.2" x2="5.6" y2="5.6" />
+          <line x1="18.4" y1="18.4" x2="19.8" y2="19.8" />
+          <line x1="2" y1="12" x2="4" y2="12" />
+          <line x1="20" y1="12" x2="22" y2="12" />
+          <line x1="4.2" y1="19.8" x2="5.6" y2="18.4" />
+          <line x1="18.4" y1="5.6" x2="19.8" y2="4.2" />
+        </svg>
+      </button>
+      <button class="nav-resume" id="resumeBtn">Resume ↗</button>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <ul class="nav-links-mobile" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="wrap">
+
+    <section id="home" class="hero">
+      <div>
+        <span class="eyebrow">Full-Stack Developer</span>
+        <h1>Building clean<br>digital <span class="thin">experiences.</span></h1>
+        <p>I design and build web products end to end — from Figma concept to deployed code — with a focus on clarity,
+          performance and craft.</p>
+        <div class="hero-btns">
+          <a href="#work" class="btn-primary">View Work</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+          <button class="btn-resume-hero" id="resumeBtnHero">
+            <svg viewBox="0 0 24 24">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14,2 14,8 20,8" />
+              <line x1="12" y1="18" x2="12" y2="12" />
+              <polyline points="9,15 12,18 15,15" />
+            </svg>
+            Resume
+          </button>
+        </div>
+      </div>
+      <div class="glass hero-card reveal">
+        <div class="hero-photo">
+          <img src="/assets/images/profile.jfif" alt="Profile photo">
+        </div>
+        <div class="hero-stats">
+          <div><b>4+</b><span>Years</span></div>
+          <div><b>30+</b><span>Projects</span></div>
+          <div><b>12</b><span>Skills</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;max-width:640px;">
+        <span class="eyebrow">Get to know me</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="timeline" data-timeline>
+        <div class="timeline-track"></div>
+
+        <div class="timeline-row right" data-row>
+          <div class="timeline-dot"></div>
+          <p class="timeline-card timeline-card--plain">
+            Full-stack web + app dev available 24/7. Currently working UI/UX &amp; editing @ Roppets company.
+          </p>
+        </div>
+
+        <div class="timeline-row left" data-row>
+          <p class="timeline-card timeline-card--plain">
+            Leading front-end + backend dev for Civentral Web and Application for Caloocan City Government. Tech
+            stack: <b>React Native</b>, <b>HTML</b>, <b>Tailwind CSS</b>, <b>PHP</b>, <b>PostgreSQL</b>,
+            <b>Supabase</b>.
+          </p>
+          <div class="timeline-dot"></div>
+        </div>
+
+        <div class="timeline-row right" data-row>
+          <div class="timeline-dot"></div>
+          <p class="timeline-card timeline-card--plain">
+            Fixing sys bugs → optimized sys design using <b>BPMN</b>, <b>DFD</b>, workflow logic. Skilled in
+            product UI/UX wireframing, user flows, responsive layout mgmt, proj scoping, problem-solving, task
+            prioritization.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="timeline-block">
+        <h3 class="timeline-title">Professional &amp; Process Skills</h3>
+        <div class="timeline" data-timeline>
+          <div class="timeline-track"></div>
+
+          <div class="timeline-row right" data-row>
+            <div class="timeline-dot"></div>
+            <div class="glass timeline-card">
+              <h5>System Design</h5>
+              <p>BPMN, DFD, workflow logic</p>
+            </div>
+          </div>
+
+          <div class="timeline-row left" data-row>
+            <div class="glass timeline-card">
+              <h5>Product UI/UX</h5>
+              <p>Wireframing, user flows, responsive layout</p>
+            </div>
+            <div class="timeline-dot"></div>
+          </div>
+
+          <div class="timeline-row right" data-row>
+            <div class="timeline-dot"></div>
+            <div class="glass timeline-card">
+              <h5>Mgmt</h5>
+              <p>Project scoping, problem-solving, task prioritization</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-block">
+        <h3 class="timeline-title">Creative &amp; Media Skills</h3>
+        <div class="timeline" data-timeline>
+          <div class="timeline-track"></div>
+
+          <div class="timeline-row right" data-row>
+            <div class="timeline-dot"></div>
+            <div class="glass timeline-card">
+              <h5>Visual Design</h5>
+              <p>Vector drawing, logo creation, brand identity</p>
+            </div>
+          </div>
+
+          <div class="timeline-row left" data-row>
+            <div class="glass timeline-card">
+              <h5>Media Prod</h5>
+              <p>Video editing, photo retouching, asset design</p>
+            </div>
+            <div class="timeline-dot"></div>
+          </div>
+
+          <div class="timeline-row right" data-row>
+            <div class="timeline-dot"></div>
+            <div class="glass timeline-card">
+              <h5>Software</h5>
+              <p>Photoshop, Illustrator, Premiere Pro, Canva</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <span class="eyebrow">Capabilities</span>
+        <h2>Tech Skills</h2>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+
+
+    </section>
+
+    <section id="team" class="reveal">
+      <div class="sec-head">
+        <span class="eyebrow">
+          <h1>Teams</h1>
+        </span>
+      </div>
+      <div class="glass team-card">
+        <div class="team-photo">
+          <img src="/assets/images/profile-sierra.png" alt="Team member photo">
+        </div>
+        <div class="team-info">
+          <h3>Joshua Sierra</h3>
+          <div class="team-role">Deep expertise across the full stack — from pixel-perfect frontends to scalable
+            infrastructure.</div>
+          <p>My flagship project — Civentral Web & App — is a live government health and sanitation platform actively
+            used by 1,000+ citizens in Caloocan City, built using PHP, React Native, Supabase, and PostgreSQL.</p>
+          <div class="team-tags">
+            <span>Design</span><span>Development</span><span>Deployment</span>
+          </div>
+          <div class="team-links">
+            <a href="https://joshuasierra.vercel.app/" target="_blank" rel="noopener">Portfolio ↗</a>
+            <a href="https://github.com/Watot12345" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://linkedin.com/in/jordandiaz" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="reveal">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Work</span>
+        <h2>Recent Projects</h2>
+      </div>
+      <div class="work-grid">
+        <div class="glass work-card">
+          <div class="work-thumb">
+            <img src="/assets/images/civentral-web.jfif" alt="Civentral Web">
+            <span class="work-badge"><svg viewBox="0 0 24 24">
+                <path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+              </svg>Featured</span>
+          </div>
+          <h4>Civentral Web</h4>
+          <span>PHP · Tailwind · PostgreSQL · Supabase</span>
+          <a href="https://healthsanitation.civentral.tech/login.php" class="work-link">View Project <span
+              class="arrow">↗</span></a>
+        </div>
+        <div class="glass work-card">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Booking Platform">
+            <span class="work-badge"><svg viewBox="0 0 24 24">
+                <path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+              </svg>Featured</span>
+          </div>
+          <h4>Booking Platform</h4>
+          <span>PHP · MySQL</span>
+          <a href="#" class="work-link">View Project <span class="arrow">↗</span></a>
+        </div>
+        <div class="glass work-card">
+          <div class="work-thumb">
+            <img src="/assets/images/civentral-app.jfif" alt="Civentral Application">
+            <span class="work-badge"><svg viewBox="0 0 24 24">
+                <path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+              </svg>Featured</span>
+          </div>
+          <h4>Civentral Application</h4>
+          <span>React Native · Expo Go · Supabase · TypeScript</span>
+          <a href="https://civentral.tech/#download-app" class="work-link">View Project <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="glass contact-card">
+        <h2>Let's build something.</h2>
+        <p>Open to freelance work and full-time roles.</p>
+        <button class="btn-primary" id="contactBtn"
+          style="border:none;cursor:pointer;font-family:'Inter',sans-serif;">Get In Touch</button>
+        <div class="contact-socials">
+          <a href="https://www.facebook.com/share/1Ci7cFq1qG/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+            Facebook
+          </a>
+          <a href="https://github.com/Raffy-3350" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
+            </svg>
+            GitHub
+          </a>
+          <a href="mailto:raffylapiz3350@gmail.com">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 4h16v16H4z" />
+              <path d="m4 6 8 7 8-7" />
+            </svg>
+            Gmail
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2026 Raffy Lapiz. All rights reserved.</footer>
+  </div>
+
+  <!-- RESUME MODAL -->
+  <div id="resume-overlay">
+    <div id="resume-modal">
+      <div class="rm-head">
+        <div class="rm-head-left">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14,2 14,8 20,8" />
+          </svg>
+          <span>Resume - Raffy Lapiz</span>
+        </div>
+        <div class="rm-actions">
+          <button class="rm-download" id="rmDownload">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7,10 12,15 17,10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download PDF
+          </button>
+          <button class="rm-close" id="rmClose">×</button>
+        </div>
+      </div>
+
+      <div class="rm-body" id="resumeContent">
+
+        <div class="rv-top">
+          <div class="rv-avatar">
+            <img src="/assets/images/profile-two.jfif" alt="Raffy Lapiz">
+          </div>
+          <div class="rv-name">
+            <h2>Raffy Lapiz</h2>
+            <p>Full-Stack Developer &amp; Designer</p>
+          </div>
+          <div class="rv-contacts">
+            raffylapiz3350@gmail.com<br>
+            github.com/Raffy-3350<br>
+            +63 969 473 4668
+          </div>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Summary</div>
+          <p style="font-size:13.5px;color:var(--ink-soft);line-height:1.7;">
+            Full-stack developer with 4+ years building end-to-end web products — from Figma wireframes to deployed
+            code. Comfortable across the entire stack: UI design, front-end, back-end APIs and cloud deployment. Focused
+            on clean, performant, and maintainable work.
+          </p>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Experience</div>
+          <div class="rv-row">
+            <div class="rv-row-head">
+              <strong>Freelance Full-Stack Developer</strong>
+              <span>2022 — Present</span>
+            </div>
+            <div class="rv-row-sub">Self-employed · Remote</div>
+            <ul>
+              <li>Built 30+ client projects spanning e-commerce, SaaS dashboards and booking systems.</li>
+              <li>Handled design, development and deployment solo for each engagement.</li>
+              <li>Stack: React, Tailwind, PHP, MySQL, Django, Python.</li>
+            </ul>
+          </div>
+          <div class="rv-row">
+            <div class="rv-row-head">
+              <strong>Junior Web Developer</strong>
+              <span>2020 — 2022</span>
+            </div>
+            <div class="rv-row-sub">Studio XYZ · On-site</div>
+            <ul>
+              <li>Developed front-end features for 10+ client sites using HTML, CSS, JS and Bootstrap.</li>
+              <li>Collaborated with designers to translate Figma mockups into pixel-perfect code.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Education</div>
+          <div class="rv-row">
+            <div class="rv-row-head">
+              <strong>B.S.Information Technology</strong>
+              <span>2023 — 2026</span>
+            </div>
+            <div class="rv-row-sub">Information Management</div>
+          </div>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Tech Skills</div>
+          <div class="rv-skills-wrap">
+            <span class="rv-skill-tag">HTML5</span>
+            <span class="rv-skill-tag">CSS3</span>
+            <span class="rv-skill-tag">Tailwind CSS</span>
+            <span class="rv-skill-tag">JavaScript</span>
+            <span class="rv-skill-tag">React</span>
+            <span class="rv-skill-tag">PHP</span>
+            <span class="rv-skill-tag">MySQL</span>
+            <span class="rv-skill-tag">Python</span>
+            <span class="rv-skill-tag">Django</span>
+            <span class="rv-skill-tag">Flask</span>
+            <span class="rv-skill-tag">Figma</span>
+            <span class="rv-skill-tag">Kotlin</span>
+            <span class="rv-skill-tag">Android</span>
+            <span class="rv-skill-tag">Blender</span>
+            <span class="rv-skill-tag">Git</span>
+            <span class="rv-skill-tag">Docker</span>
+          </div>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Professional &amp; Process Skills</div>
+          <div class="rv-row">
+            <ul>
+              <li><strong>System Design:</strong> BPMN, DFD, workflow logic</li>
+              <li><strong>Product UI/UX:</strong> Wireframing, user flows, responsive layout</li>
+              <li><strong>Mgmt:</strong> Project scoping, problem-solving, task prioritization</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Creative &amp; Media Skills</div>
+          <div class="rv-row">
+            <ul>
+              <li><strong>Visual Design:</strong> Vector drawing, logo creation, brand identity</li>
+              <li><strong>Media Prod:</strong> Video editing, photo retouching, asset design</li>
+              <li><strong>Software:</strong> Photoshop, Illustrator, Premiere Pro, Canva</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rv-section">
+          <div class="rv-section-title">Projects</div>
+          <div class="rv-row">
+            <div class="rv-row-head"><strong>Civentral Website</strong><span>PHP · Tailwind · PostgreSQL ·
+                Supabase</span></div>
+            <div class="rv-row-sub">Real-time AI Analytics with Generated Reports.</div>
+          </div>
+          <div class="rv-row">
+            <div class="rv-row-head"><strong>Booking Platform</strong><span>PHP · MySQL</span></div>
+            <div class="rv-row-sub">Multi-vendor booking system with calendar sync and payment integration.</div>
+          </div>
+          <div class="rv-row">
+            <div class="rv-row-head"><strong>Portfolio Builder</strong><span>React Native · Expo Go · Supabase ·
+                TypeScript</span></div>
+            <div class="rv-row-sub">A Smart City Services the City at your Fingertips.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT MODAL -->
+  <div id="contact-overlay">
+    <div id="contact-modal">
+      <div class="rm-head">
+        <div class="rm-head-left">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 4h16v16H4z" />
+            <path d="m4 6 8 7 8-7" />
+          </svg>
+          <span>Get In Touch</span>
+        </div>
+        <button class="rm-close" id="cmClose">×</button>
+      </div>
+      <div class="rm-body">
+        <form id="contactForm" class="cm-form">
+          <label>Name
+            <input type="text" name="name" required placeholder="Your name">
+          </label>
+          <label>Email
+            <input type="email" name="email" required placeholder="you@email.com">
+          </label>
+          <label>Message
+            <textarea name="message" rows="5" required placeholder="Tell me about your project…"></textarea>
+          </label>
+          <button type="submit" class="btn-primary cm-submit">Send Message</button>
+          <p class="cm-note" id="cmNote"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHATBOT -->
+  <button id="chat-btn" aria-label="Open chat">
+    <div class="chat-pulse"></div>
+    <svg viewBox="0 0 24 24">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+    </svg>
+  </button>
+
+  <div id="chat-window">
+    <div class="chat-head">
+      <div class="chat-avatar">
+        <svg viewBox="0 0 24 24">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg>
+      </div>
+      <div class="chat-head-info">
+        <strong>Raffy Assistant</strong>
+        <span>● Online now</span>
+      </div>
+      <button class="chat-close" id="chatClose">×</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-suggestions" id="chipBar">
+      <button class="chip">👋 Who are you?</button>
+      <button class="chip">🛠 Skills?</button>
+      <button class="chip">💼 Projects?</button>
+      <button class="chip">📬 Hire?</button>
+    </div>
+    <div class="chat-foot">
+      <input id="chat-input" type="text" placeholder="Ask me anything…" autocomplete="off">
+      <button id="chat-send">
+        <svg viewBox="0 0 24 24">
+          <line x1="22" y1="2" x2="11" y2="13" />
+          <polygon points="22,2 15,22 11,13 2,9" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- SCRIPT 1: skills, loader, reveal, scroll -->
+  <script>
+    // theme toggle (dark / light) — persisted via localStorage
+    const SUN = `<circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.2" y1="4.2" x2="5.6" y2="5.6"/><line x1="18.4" y1="18.4" x2="19.8" y2="19.8"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.2" y1="19.8" x2="5.6" y2="18.4"/><line x1="18.4" y1="5.6" x2="19.8" y2="4.2"/>`;
+    const MOON = `<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/>`;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+
+    function setTheme(mode) {
+      document.documentElement.setAttribute('data-theme', mode);
+      localStorage.setItem('theme', mode);
+      themeIcon.innerHTML = mode === 'dark' ? MOON : SUN;
+    }
+    setTheme(localStorage.getItem('theme') || 'light');
+    themeToggle.addEventListener('click', () => {
+      setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+
+    const skills = [
+      ["HTML5", 100], ["Figma", 100], ["CSS", 94], ["Tailwind CSS", 89], ["PHP", 86],
+      ["MySQL", 86], ["JavaScript", 80], ["Bootstrap", 46], ["Java", 43], ["Python", 40],
+      ["Django", 36], ["Flask", 30], ["Android", 30], ["Kotlin", 29], ["Blender", 26]
+    ];
+    const grid = document.getElementById('skillsGrid');
+    skills.forEach(([name, val]) => {
+      const card = document.createElement('div');
+      card.className = 'glass skill-card';
+      card.innerHTML = `
+        <div class="skill-top"><span>${name}</span><span>${val}%</span></div>
+        <div class="bar-track"><div class="bar-fill" data-val="${val}"></div></div>
+      `;
+      grid.appendChild(card);
+    });
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.val + '%');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    io.observe(document.getElementById('skills'));
+
+    setTimeout(() => {
+      document.getElementById('loaderDots').classList.add('dots-off');
+      document.getElementById('loaderLogo').classList.add('logo-on');
+      document.getElementById('loaderWrap').classList.add('ring-on');
+    }, 2000);
+
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('loader').classList.add('hide');
+        document.body.classList.remove('loading');
+      }, 5000);
+    });
+
+    const revealIO = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => revealIO.observe(el));
+
+    // timeline row slide-in (alternating right/left, per row)
+    const rowIO = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); rowIO.unobserve(e.target); }
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('[data-row]').forEach(el => rowIO.observe(el));
+
+    window.addEventListener('scroll', () => {
+      document.querySelector('nav').classList.toggle('scrolled', window.scrollY > 20);
+    });
+  </script>
+
+  <!-- SCRIPT 2: particles -->
+  <script>
+    const canvas = document.getElementById('bg-canvas');
+    const ctx = canvas.getContext('2d');
+    let w, h, particles = [];
+    const COUNT = 90, MOUSE_R = 130;
+    let mx = innerWidth / 2, my = innerHeight / 2, moved = false;
+
+    function resize() { w = canvas.width = innerWidth; h = canvas.height = innerHeight; }
+    addEventListener('resize', resize); resize();
+    addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; moved = true; });
+
+    class P {
+      constructor() { this.reset(); }
+      reset() {
+        this.x = Math.random() * w; this.y = Math.random() * h;
+        this.vx = (Math.random() - 0.5) * 0.25; this.vy = (Math.random() - 0.5) * 0.25;
+        this.r = Math.random() * 1.8 + 0.6; this.op = Math.random() * 0.7 + 0.3;
+      }
+      update() {
+        this.x += this.vx; this.y += this.vy;
+        if (this.x < 0 || this.x > w) this.vx *= -1;
+        if (this.y < 0 || this.y > h) this.vy *= -1;
+        if (moved) {
+          const dx = this.x - mx, dy = this.y - my, d = Math.hypot(dx, dy);
+          if (d < MOUSE_R && d > 0) {
+            const f = (MOUSE_R - d) / MOUSE_R, a = Math.atan2(dy, dx);
+            this.x += Math.cos(a) * f * 1.1; this.y += Math.sin(a) * f * 1.1;
+          }
+        }
+      }
+      draw() {
+        ctx.beginPath(); ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+        const rgb = document.documentElement.getAttribute('data-theme') === 'dark' ? '255,255,255' : '0,0,0';
+        ctx.fillStyle = `rgba(${rgb},${this.op})`; ctx.fill();
+      }
+    }
+
+    for (let i = 0; i < COUNT; i++) particles.push(new P());
+
+    function lines() {
+      const rgb = document.documentElement.getAttribute('data-theme') === 'dark' ? '255,255,255' : '0,0,0';
+      for (let i = 0; i < particles.length; i++)
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x, dy = particles[i].y - particles[j].y;
+          const d = Math.hypot(dx, dy);
+          if (d < 110) {
+            ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.strokeStyle = `rgba(${rgb},${0.5 * (1 - d / 110)})`;
+            ctx.lineWidth = 1.2; ctx.stroke();
+          }
+        }
+    }
+
+    function loop() {
+      ctx.clearRect(0, 0, w, h);
+      particles.forEach(p => { p.update(); p.draw(); });
+      lines();
+      requestAnimationFrame(loop);
+    }
+    loop();
+  </script>
+
+  <!-- SCRIPT 3: mobile nav -->
+  <script>
+    const navToggleBtn = document.getElementById('navToggle');
+    const navLinksEl = document.getElementById('navLinks');
+    navToggleBtn.addEventListener('click', () => {
+      navLinksEl.classList.toggle('open');
+      navToggleBtn.classList.toggle('active');
+      document.body.classList.toggle('nav-open');
+    });
+    document.querySelectorAll('#navLinks a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinksEl.classList.remove('open');
+        navToggleBtn.classList.remove('active');
+        document.body.classList.remove('nav-open');
+      });
+    });
+  </script>
+
+  <!-- SCRIPT 4: resume modal -->
+  <script>
+    const overlay = document.getElementById('resume-overlay');
+    const rmClose = document.getElementById('rmClose');
+    const rmDownload = document.getElementById('rmDownload');
+    const resumeBtn = document.getElementById('resumeBtn');
+    const resumeBtnHero = document.getElementById('resumeBtnHero');
+
+    function openResume() { overlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function closeResume() { overlay.classList.remove('open'); document.body.style.overflow = ''; }
+
+    resumeBtn.addEventListener('click', openResume);
+    resumeBtnHero.addEventListener('click', openResume);
+    rmClose.addEventListener('click', closeResume);
+    overlay.addEventListener('click', e => { if (e.target === overlay) closeResume(); });
+
+    rmDownload.addEventListener('click', () => {
+      // print-to-PDF — browser shows Save as PDF option
+      window.print();
+    });
+  </script>
+
+  <!-- SCRIPT 4b: contact modal -->
+  <script>
+    const contactOverlay = document.getElementById('contact-overlay');
+    const contactBtn = document.getElementById('contactBtn');
+    const cmClose = document.getElementById('cmClose');
+    const contactForm = document.getElementById('contactForm');
+    const cmNote = document.getElementById('cmNote');
+
+    function openContact() { contactOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function closeContact() { contactOverlay.classList.remove('open'); document.body.style.overflow = ''; }
+
+    contactBtn.addEventListener('click', openContact);
+    cmClose.addEventListener('click', closeContact);
+    contactOverlay.addEventListener('click', e => { if (e.target === contactOverlay) closeContact(); });
+
+    contactForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const data = new FormData(contactForm);
+      const name = data.get('name'), email = data.get('email'), message = data.get('message');
+      // opens mail client with prefilled fields — swap for real backend/API later
+      window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=raffylapiz3350@gmail.com&su=${encodeURIComponent('Portfolio inquiry from ' + name)}&body=${encodeURIComponent(message + '\n\nFrom: ' + email)}`, '_blank');
+      cmNote.textContent = "Opening your email client…";
+      setTimeout(() => { contactForm.reset(); closeContact(); cmNote.textContent = ''; }, 1200);
+    });
+  </script>
+
+  <!-- SCRIPT 5: chatbot -->
+  <script src="/assets/js/chatbot.js" defer></script>
+
+  <!-- SCRIPT 6: anti-inspect deterrents (light, not real protection) -->
+  <script>
+    // disable right-click
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+    // block F12 / DevTools keyboard shortcuts
+    document.addEventListener('keydown', e => {
+      if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key)) ||
+        (e.ctrlKey && e.key === 'U')
+      ) {
+        e.preventDefault();
+      }
+    });
+
+    // detect DevTools open via window size diff
+    setInterval(() => {
+      if (
+        window.outerWidth - window.innerWidth > 160 ||
+        window.outerHeight - window.innerHeight > 160
+      ) {
+        document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif;font-size:1.2rem;">Inspection is disabled.</div>';
+      }
+    }, 1000);
+  </script>
+
+</body>
+
+</html>
