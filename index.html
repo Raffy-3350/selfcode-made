@@ -576,14 +576,14 @@
     });
 
     const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.val + '%');
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.3 });
-    io.observe(document.getElementById('skills'));
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.val + '%');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('.skill-card').forEach(card => io.observe(card));
 
     setTimeout(() => {
       document.getElementById('loaderDots').classList.add('dots-off');
